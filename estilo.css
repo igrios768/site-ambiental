@@ -1,0 +1,67 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4; /* Fundo cinza claro para a página */
+    color: #333; /* Cor do texto principal */
+}
+
+header {
+    background-color: #008000; /* Cor verde para o cabeçalho */
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.5em;
+}
+
+nav {
+    background-color: #006400; /* Verde mais escuro para o menu */
+    overflow: hidden;
+    text-align: center;
+}
+
+nav a {
+    display: inline-block;
+    color: white;
+    text-align: center;
+    padding: 14px 20px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+nav a:hover {
+    background-color: #3cb371; /* Verde médio no hover */
+}
+
+.container {
+    width: 80%;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: white;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    /* AUMENTO NO ESPAÇO INFERIOR PARA O FOOTER */
+    margin-bottom: 100px; /* Garante que haja espaço após o conteúdo */
+}
+
+h2 {
+    color: #006400; /* Cor verde escura para subtítulos */
+    border-bottom: 2px solid #3cb371;
+    padding-bottom: 5px;
+}
+
+footer {
+    background-color: #008000;
+    color: white;
+    text-align: center;
+    padding: 10px 0;
+    /* REMOÇÃO DO FIXED POSITION */
+    /* position: fixed;  <-- Foi removido ou comentado */
+    bottom: 0;
+    width: 100%;
+}
